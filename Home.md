@@ -1,1 +1,1 @@
-Welcome to the acheron wiki!
+Welcome to the Acheron wiki!
