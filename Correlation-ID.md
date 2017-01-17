@@ -12,7 +12,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
 }' "http://localhost:8080/admin/plugin-configs"
 ```
 JSON body parameters:
-- ```route_id```: the route this plugin configuration applies to.
+- ```route_id``` (*required*): the route this plugin configuration applies to.
 - ```consumer_id```: the consumer this plugin configuration applies to.
 - ```http_methods```: the HTTP methods this plugin configuration applies to, e.g. ```POST```. The asterisk character (```*```) captures all methods. Please keep all method names uppercase, e.g. use ```GET``` instead of ```get```.
 - ```config```: a JSON object containing plugin-specific configuration parameters
