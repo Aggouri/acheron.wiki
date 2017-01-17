@@ -25,7 +25,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
 }' "http://localhost:8080/admin/consumers/<consumer_id>/api-keys"
 ```
 URL parameters:
-- ```<consumer_id>```: The consumer ID of this request
+- ```<consumer_id>```: The consumer ID to associate the API key to.
 
 JSON body parameters:
 - ```api_key```: The unique API key. It is recommended you let the system create one for you.
