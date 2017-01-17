@@ -1,0 +1,1 @@
+Plugins represent a certain type of behaviour that you can apply to an API route and consumer.
