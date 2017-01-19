@@ -1,4 +1,5 @@
 1. [[Home|Home]]
+1. [[Setup|Manual-setup]]
 1. [[Routes|Routes]]
 1. [[Consumers|Consumers]]
 1. [[Plugins|Plugins]]
