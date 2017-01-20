@@ -38,7 +38,7 @@ JSON body parameters:
 ## Obtain Access token
 To obtain an access token, a consumer must use their OAuth2 client credentials according to the OAuth2 flows they support. The OAuth2 endpoints depend on the authorisation server's (e.g. Hydra) route configuration. By default, they are the following:
 - auth endpoint: ```http://localhost:8080/hydra/realm1/oauth2/auth```
-- token endpoint: ```http://localhost:8080/hydra/realm1/oauth2/auth```
+- token endpoint: ```http://localhost:8080/hydra/realm1/oauth2/token```
 
 Example request for the ```client_credentials``` grant and a hypothetical API called ```balances```:
 ```
