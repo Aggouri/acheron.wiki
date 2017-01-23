@@ -50,7 +50,7 @@ $ SYSTEM_SECRET=awesomesecretthatislongenoughtonotbeignored docker-compose start
 Acheron stores configuration in Apache Cassandra. To create the store, simply run the following command in the project's root:
 
 ```
-$ docker exec acheron_cassandra cqlsh --request-timeout=3600 -e "$(cat src/main/db/ddl/cassandra/ddl.cql)"
+$ docker exec acheron_cassandra cqlsh --request-timeout=3600 -e "$(cat src/main/db/cassandra/ddl.cql)"
 ```
 
 Add the Hydra route via the ```/admin/routes``` endpoint, making sure you replace the URLs should you have a different set up:
