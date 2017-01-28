@@ -43,8 +43,8 @@ curl -X POST -H "Content-Type: application/json" -d '{
     "http_methods": [
       "GET", "POST"
     ],
-    "path": "/accounts/**",
-    "service_id": "accounts",
+    "path": "/balances/**",
+    "service_id": "balances",
     "url": "http://localhost:10000/balances",
     "keep_prefix": false,
     "retryable": false,
