@@ -14,7 +14,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
      "limit": <limit_per_window>,
      "window": <seconds_per_window>
  }
-}' "http://localhost:8080/admin/plugin-configs"
+}' "http://localhost:9090/admin/plugin-configs"
 ```
 
 JSON body parameters:
@@ -43,7 +43,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
      "limit": 30,
      "window": 60
  }
-}' "http://localhost:8080/admin/plugin-configs"
+}' "http://localhost:9090/admin/plugin-configs"
 ```
 
 # Usage
