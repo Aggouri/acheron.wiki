@@ -9,7 +9,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
 "http_methods": [
   "*"
  ]
-}' "http://localhost:8080/admin/plugin-configs"
+}' "http://localhost:9090/admin/plugin-configs"
 ```
 JSON body parameters:
 - ```route_id``` (*required*): the route this plugin configuration applies to.
@@ -22,7 +22,7 @@ To call an API protected with API Key authentication, consumers must use their A
 To register an API key, use the following request:
 ```
 curl -X POST -H "Content-Type: application/json" -d '{
-}' "http://localhost:8080/admin/consumers/<consumer_id>/api-keys"
+}' "http://localhost:9090/admin/consumers/<consumer_id>/api-keys"
 ```
 URL parameters:
 - ```<consumer_id>```: The consumer ID to associate the API key to.
