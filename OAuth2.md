@@ -9,7 +9,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
 "http_methods": [
   "*"
  ]
-}' "http://localhost:8080/admin/plugin-configs"
+}' "http://localhost:9090/admin/plugin-configs"
 ```
 JSON body parameters:
 - ```route_id``` (*required*): the route this plugin configuration applies to.
@@ -24,7 +24,7 @@ To register an OAuth2 client, use the following request:
 curl -X POST -H "Content-Type: application/json" -d '{
 	"scope": "<scopes>",
 	"grant_types": ["client_credentials", "authorization_code"]
-}' "http://localhost:8080/admin/consumers/<consumer_id>/oauth2-clients
+}' "http://localhost:9090/admin/consumers/<consumer_id>/oauth2-clients
 ```
 URL parameters:
 - ```<consumer_id>```: The consumer ID. The OAuth2 client will be associated to this consumer.
