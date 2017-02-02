@@ -15,7 +15,9 @@ OAUTH2_CLIENT_ID=7f15f8b8-98d5-4d25-bb1b-d45614766e03
 OAUTH2_CLIENT_SECRET=YCWwEAqnogn(O0uBFrqh$_9hsR
 ```
 
-By default, Acheron runs on port 8080, but you can change this by exporting the ```SERVER_PORT``` environment variable, e.g.:
+By default, Acheron runs on ports 8080 and 9090. The first port is the server port, used for serving the APIs. The second one is the admin port, used for configuration requests. You can change the server and admin ports by exporting the ```SERVER_PORT``` and ```ADMIN_PORT``` environment variables, respectively. 
+
+For example:
 
 ```
 SERVER_PORT=9000 ./mvnw spring-boot:run
@@ -67,7 +69,7 @@ $ curl -i -X POST -H "Content-Type: application/json" -d '{
     "retryable": false,
     "override_sensitive_headers": true,
     "sensitive_headers": []
-}' "http://localhost:8080/admin/routes"
+}' "http://localhost:9090/admin/routes"
 ```
 
 ## Hydra Configuration
