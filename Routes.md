@@ -22,7 +22,7 @@ Create a route by calling the ```/admin/routes``` endpoint:
 ```
 curl -X POST -H "Content-Type: application/json" -d '{
     // JSON parameters
-}' "http://localhost:8080/admin/routes"
+}' "http://localhost:9090/admin/routes"
 ```
 
 JSON body parameters:
@@ -50,5 +50,5 @@ curl -X POST -H "Content-Type: application/json" -d '{
     "retryable": false,
     "override_sensitive_headers": false,
     "sensitive_headers": []
-}' "http://localhost:8080/admin/routes"
+}' "http://localhost:9090/admin/routes"
 ```
