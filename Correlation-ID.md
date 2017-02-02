@@ -9,7 +9,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
 "http_methods": [
   "*"
  ]
-}' "http://localhost:8080/admin/plugin-configs"
+}' "http://localhost:9090/admin/plugin-configs"
 ```
 JSON body parameters:
 - ```route_id``` (*required*): the route this plugin configuration applies to.
@@ -31,7 +31,7 @@ curl -X POST -H "Content-Type: application/json" -d '{
  "config": {
  	"custom_header_name": "AMAZING_CORRELATION"
  }
-}' "http://localhost:8080/admin/plugin-configs"
+}' "http://localhost:9090/admin/plugin-configs"
 ```
 
 # Usage
